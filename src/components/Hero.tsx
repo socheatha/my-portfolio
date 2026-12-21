@@ -18,7 +18,7 @@ export default function Hero() {
         >
           <div className="absolute inset-0 rounded-full bg-accent-400/20 blur-2xl" />
           <img
-            src="./y4GgyUgHkk43pXYs2ff9QgvSuVHlIZEQAoXPjJX0.jpg"
+            src="/y4GgyUgHkk43pXYs2ff9QgvSuVHlIZEQAoXPjJX0.jpg"
             alt="Socheatha Tey"
             className="relative w-full h-full rounded-full object-cover object-[58%_28%] ring-2 ring-accent-400/70 ring-offset-4 ring-offset-ink-950"
           />
@@ -77,8 +77,10 @@ export default function Hero() {
           className="mt-12 flex items-center justify-center gap-5"
         >
           <a
-            href="#contact"
-            aria-label="Contact Socheatha Tey"
+            href="https://www.linkedin.com/in/socheatha-tey-b85891b0"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Socheatha Tey on LinkedIn"
             className="w-10 h-10 rounded-full glass flex items-center justify-center text-ink-300 hover:text-accent-400 hover:border-accent-500/50 transition-all duration-200"
           >
             <Linkedin size={18} />

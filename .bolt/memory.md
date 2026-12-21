@@ -6,6 +6,8 @@
 - User owns and hosts 2 applications featured as portfolio projects, each with a live demo link:
   - Clinic Management System — https://clinic.msswebcenter.com
   - Rent Room Management System — https://rentroom.msswebcenter.com
+- User's LinkedIn: https://www.linkedin.com/in/socheatha-tey-b85891b0 (linked in navbar and hero).
+- Banking work at ALLWEB is tied to Cegid Exabanque: https://www.cegid.com/global/products/cegid-exabanque/
 
 ## Brand personality & voice
 
@@ -16,7 +18,8 @@
 - Work experience and project entries use structured formatting: bullet lists per entry plus technology tag-style chips for scannability; responsive spacing for mobile and desktop.
 - Project cards include external live links opening in a new tab.
 - Avoid violet-toned gradient cards in the projects section (removed for consistency).
-- Hero section includes the user's actual portrait photo (uploaded): responsive circular profile image with accent ring, subtle glow effect, clean crop, and accessible alt text. Photo placement question resolved — hero, not About.
+- Hero section includes the user's actual portrait photo (uploaded): responsive circular profile image with accent ring, subtle glow effect, clean crop, and accessible alt text. Photo placement resolved — hero, not About.
+- Navbar is minimal: no personal name/logo label, no "Let's Talk" CTA button; contains a LinkedIn link instead.
 
 ## Decisions, constraints & rationale
 
@@ -27,9 +30,10 @@
   - **ANT Training Center**: teaching HTML, CSS, Bootstrap, JavaScript, jQuery, PHP, MySQL, basic Laravel; built student management and student survey systems. Dates still missing.
   - **Newdays Opensource**: January 2018 – June 2019. POS systems; stock/ingredient management; employee, attendance, salary, finance, HR systems; logistics; school management systems. Stack: PHP, MySQL.
   - **Flexible Solution**: January 2019 – December 2019. Real-estate evaluation; road map project; Web APIs; data scraping; internal projects. Stack: TypeScript, React.js, React Native, PHP, Laravel, Node.js, PostgreSQL. Tools: Git, GitHub, Redmine, Slack.
-  - **ALLWEB**: January 2020 – Present. Banking project; new features; maintenance, restructuring, performance optimization. Stack: HTML, CSS, JavaScript, jQuery, jQuery UI, AJAX, PHP (custom MVC), PostgreSQL. Security/quality: OWASP, PHPStan, Snyk, SOLID, PSR. Tooling: Composer, Docker, Pest, SVN, Git, Bitbucket, Azure, Jira, Linux, Compute Engine, VPN, SSH.
+  - **ALLWEB**: January 2020 – Present. Banking project (Cegid Exabanque, linked); new features; maintenance, restructuring, performance optimization. Stack: HTML, CSS, JavaScript, jQuery, jQuery UI, AJAX, PHP (custom MVC), PostgreSQL. Security/quality: OWASP, PHPStan, Snyk, SOLID, PSR. Tooling: Composer, Docker, Pest, SVN, Git, Bitbucket, Azure, Jira, Linux, Compute Engine, VPN, SSH.
 - Newdays/Flexible Solution overlap (Jan–Jun 2019) retained as provided; not a blocker.
 - Personal photo integrated into hero after user upload; build successful. No stock photos to be used for the portrait.
+- Latest change set (build successful): navbar simplified (removed name and Let's Talk), LinkedIn link added, external links attached to Clinic, Rent Room, and Banking cards.
 
 ## Open questions & assumptions
 

@@ -36,7 +36,7 @@ const projects = [
   },
   {
     title: 'Banking software',
-    href: undefined,
+    href: 'https://www.cegid.com/global/products/cegid-exabanque/',
     category: 'Web platforms',
     desc: 'Implementing features, maintaining codebases, restructuring systems, and improving performance for banking-related software.',
     features: ['Feature delivery', 'Code maintenance', 'System restructuring', 'Performance optimization'],

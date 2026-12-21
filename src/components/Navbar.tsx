@@ -3,12 +3,13 @@ import { motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 
 const links = [
-  { label: 'About', href: '#about' },
-  { label: 'Work', href: '#projects' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Education', href: '#education' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'About', href: '#about', external: false },
+  { label: 'Work', href: '#projects', external: false },
+  { label: 'Skills', href: '#skills', external: false },
+  { label: 'Experience', href: '#experience', external: false },
+  { label: 'Education', href: '#education', external: false },
+  { label: 'Contact', href: '#contact', external: false },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/socheatha-tey-b85891b0', external: true },
 ];
 
 export default function Navbar() {
@@ -30,27 +31,19 @@ export default function Navbar() {
         scrolled ? 'glass py-3' : 'py-5 bg-transparent'
       }`}
     >
-      <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
-        <a href="#" className="font-display font-bold text-xl text-white tracking-tight">
-          Alex<span className="text-accent-400">.</span>Rivera
-        </a>
-
+      <div className="max-w-6xl mx-auto px-6 flex items-center justify-end">
         <div className="hidden md:flex items-center gap-8">
           {links.map((link) => (
             <a
               key={link.href}
               href={link.href}
+              target={link.external ? '_blank' : undefined}
+              rel={link.external ? 'noopener noreferrer' : undefined}
               className="text-sm font-medium text-ink-300 hover:text-white transition-colors duration-200"
             >
               {link.label}
             </a>
           ))}
-          <a
-            href="#contact"
-            className="text-sm font-semibold px-4 py-2 rounded-full bg-accent-500 text-ink-950 hover:bg-accent-400 transition-colors duration-200"
-          >
-            Let's Talk
-          </a>
         </div>
 
         <button
@@ -74,6 +67,8 @@ export default function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
+                target={link.external ? '_blank' : undefined}
+                rel={link.external ? 'noopener noreferrer' : undefined}
                 onClick={() => setOpen(false)}
                 className="px-4 py-3 rounded-lg text-ink-300 hover:bg-ink-800 hover:text-white transition-colors"
               >
