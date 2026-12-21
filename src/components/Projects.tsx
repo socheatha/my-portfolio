@@ -90,7 +90,14 @@ export default function Projects() {
                 <span className="absolute bottom-5 left-6 text-xs font-medium px-3 py-1.5 rounded-full bg-ink-950/40 backdrop-blur text-white border border-white/10">{project.category}</span>
               </div>
               <div className="p-6">
-                <div className="flex items-start justify-between gap-4 mb-3"><h3 className="font-display font-bold text-xl text-white group-hover:text-accent-400 transition-colors">{project.title}</h3>{project.href ? <a href={project.href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${project.title}`}><ArrowUpRight size={20} className="text-ink-500 group-hover:text-accent-400 group-hover:rotate-45 transition-all duration-300 shrink-0 mt-1" /></a> : <ArrowUpRight size={20} className="text-ink-500 group-hover:text-accent-400 group-hover:rotate-45 transition-all duration-300 shrink-0 mt-1" />}</div>
+                <div className="flex items-start justify-between gap-4 mb-3">
+                    {project.href ? <a href={project.href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${project.title}`}>
+                        <h3 className="font-display font-bold text-xl text-white group-hover:text-accent-400 transition-colors">{project.title}</h3>
+                    </a> : <h3 className="font-display font-bold text-xl text-white">{project.title}</h3>}
+                    {project.href ? <a href={project.href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${project.title}`}>
+                        <ArrowUpRight size={20} className="text-ink-500 group-hover:text-accent-400 group-hover:rotate-45 transition-all duration-300 shrink-0 mt-1" />
+                    </a> : <></>}
+                </div>
                 <p className="text-sm text-ink-400 leading-relaxed mb-5">{project.desc}</p>
                 <h4 className="text-sm font-semibold text-white mb-2">Key features</h4>
                 <ul className="space-y-2 text-sm text-ink-400 leading-relaxed list-disc list-outside pl-4">
