@@ -18,7 +18,7 @@ export default function Hero() {
         >
           <div className="absolute inset-0 rounded-full bg-accent-400/20 blur-2xl" />
           <img
-            src={`${import.meta.env.BASE_URL}y4GgyUgHkk43pXYs2ff9QgvSuVHlIZEQAoXPjJX0.jpg`}
+            src="./y4GgyUgHkk43pXYs2ff9QgvSuVHlIZEQAoXPjJX0.jpg"
             alt="Socheatha Tey"
             className="relative w-full h-full rounded-full object-cover object-[58%_28%] ring-2 ring-accent-400/70 ring-offset-4 ring-offset-ink-950"
           />
